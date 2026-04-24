@@ -1,0 +1,44 @@
+{
+  "name": "ts-url-state",
+  "version": "1.0.0",
+  "description": "Type-safe bidirectional sync between TypeScript objects and URL search parameters. Serialize, deserialize, diff, and listen to URL state changes with full type inference.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "url",
+    "query-params",
+    "state-management",
+    "typescript",
+    "serialization",
+    "browser",
+    "history-api",
+    "search-params",
+    "url-state",
+    "type-safe"
+  ],
+  "author": "AVANT-ICONIC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ava-avant-iconic/ts-url-state.git"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^30.3.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
